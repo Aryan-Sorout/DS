@@ -10,3 +10,6 @@
 [submodule "Speech-Recognition"]
 	path = Projects/Speech-Recognition
 	url = https://github.com/Aryan-Sorout/Speech-Recognition.git
+[submodule "Fieldwork"]
+	path = Projects/Fieldwork
+	url = https://github.com/Aryan-Sorout/Projects.git
