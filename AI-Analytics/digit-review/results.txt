@@ -1,0 +1,9 @@
+Logistic accuracy 96.89%
+SVM probability argmax accuracy 98.22%
+Threshold 0.64 | accepted 432/450 | accuracy 99.54%
+0.00 | coverage 100.00% | accuracy 98.22%
+0.50 | coverage 97.56% | accuracy 99.54%
+0.70 | coverage 94.67% | accuracy 99.77%
+0.90 | coverage 78.00% | accuracy 99.72%
+0.95 | coverage 58.00% | accuracy 100.00%
+0.99 | coverage 9.11% | accuracy 100.00%

@@ -1,0 +1,10 @@
+k=2 | silhouette 0.259 | median bootstrap ARI 0.498
+k=3 | silhouette 0.285 | median bootstrap ARI 0.933
+k=4 | silhouette 0.259 | median bootstrap ARI 0.718
+k=5 | silhouette 0.232 | median bootstrap ARI 0.695
+k=6 | silhouette 0.237 | median bootstrap ARI 0.661
+k=7 | silhouette 0.204 | median bootstrap ARI 0.646
+External cultivar agreement (ARI) 0.897
+65 samples | alcohol -0.93 SD, color_intensity -0.90 SD, proline -0.75 SD
+51 samples | od280/od315_of_diluted_wines -1.29 SD, flavanoids -1.22 SD, hue -1.16 SD
+62 samples | proline +1.13 SD, flavanoids +0.98 SD, total_phenols +0.89 SD

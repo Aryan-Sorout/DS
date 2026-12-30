@@ -1,0 +1,5 @@
+Allocation check p=0.317
+Purchase | +0.80 pp | 95% CI [0.21, 1.40] | p=0.0084
+Refund | +0.27 pp | 95% CI [0.12, 0.41] | p=0.0003
+Kept purchase | +0.54 pp | 95% CI [-0.05, 1.12] | p=0.0709
+Hold

@@ -1,0 +1,6 @@
+1956 seasonal vs ridge MAE [44.2  8.6]
+1957 seasonal vs ridge MAE [40.2 12.4]
+1958 seasonal vs ridge MAE [12.6 43. ]
+1959 seasonal vs ridge MAE [47.3 35.3]
+1960 seasonal vs ridge MAE [47.8 34.9]
+Average MAE [38.4 26.9]
