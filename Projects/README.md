@@ -1,5 +1,7 @@
 # Aryan Sorout ## Fieldwork
 
+[AI & analytics portfolio](https://github.com/Aryan-Sorout/Projects) · [Coursework directory](https://github.com/Aryan-Sorout/DS/tree/main/College)
+
 [Explore all ten projects](https://github.com/Aryan-Sorout/Projects) · [Download the seven-dashboard preview](https://raw.githubusercontent.com/Aryan-Sorout/Projects/main/Fieldwork.html) · [Run the full suite locally](https://github.com/Aryan-Sorout/Projects#run-all-ten-locally)
 
 Save the preview as HTML and open it in a browser. The résumé, PDF and interview tools require the local server. Each project title below links to its source code.

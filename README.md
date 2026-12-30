@@ -1,7 +1,16 @@
-# Aryan Sorout
+# Aryan Sorout | Computer science coursework
 
-[Projects](Projects) · [College coursework](College)
+**[Explore my AI and data analytics portfolio →](https://github.com/Aryan-Sorout/Projects)**
 
-Explore [machine learning and analytics](Projects/AI-Analytics) or the [speech recognition web app](https://github.com/Aryan-Sorout/Speech-Recognition).
+## College
 
-To download all linked repositories with an existing clone, run `git submodule update --init --recursive`.
+| Subject | Materials |
+| --- | --- |
+| [Data structures](College/Data-Structures) | C implementations and lab exercises |
+| [Object-oriented programming](https://github.com/Aryan-Sorout/Java) | Java and JavaFX |
+| [Database systems](https://github.com/Aryan-Sorout/DBMS-Lab) | Database labs and C# Windows Forms |
+| [Information security](https://github.com/Aryan-Sorout/IS-Lab) | Python exercises and reports |
+
+[Coursework directory](College) · [Full project directory](Projects)
+
+To fetch the linked repositories after cloning, run `git submodule update --init --recursive`.
