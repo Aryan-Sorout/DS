@@ -1,0 +1,12 @@
+[submodule "Java"]
+	path = College/Java
+	url = https://github.com/Aryan-Sorout/Java.git
+[submodule "DBMS-Lab"]
+	path = College/DBMS-Lab
+	url = https://github.com/Aryan-Sorout/DBMS-Lab.git
+[submodule "IS-Lab"]
+	path = College/IS-Lab
+	url = https://github.com/Aryan-Sorout/IS-Lab.git
+[submodule "Speech-Recognition"]
+	path = Projects/Speech-Recognition
+	url = https://github.com/Aryan-Sorout/Speech-Recognition.git

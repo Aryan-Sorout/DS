@@ -1,3 +1,7 @@
-# DS-Lab
+# Aryan Sorout
 
-[AI & analytics portfolio](AI-Analytics) · Five Python and SQL case studies covering machine learning, forecasting, retention and A/B testing.
+[Projects](Projects) · [College coursework](College)
+
+Explore [machine learning and analytics](Projects/AI-Analytics) or the [speech recognition web app](https://github.com/Aryan-Sorout/Speech-Recognition).
+
+To download all linked repositories with an existing clone, run `git submodule update --init --recursive`.
